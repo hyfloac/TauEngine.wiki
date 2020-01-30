@@ -1,3 +1,4 @@
+# Log_10(x) vs Log_2(x) / Log_2(10)
 Recently I was a having a conversation with someone as to why I sometimes choose to use `Log_2(x) / Log_2(10)` instead of a direct `Log_10(x)`, so I thought I would permanently document my reasoning.
 
 # High Level Call
